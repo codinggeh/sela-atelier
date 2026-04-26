@@ -1,0 +1,232 @@
+{
+  "locale": "id",
+  "seo": {
+    "title": "Sela Atelier | Eau de Parfum 10 ml dan 50 ml",
+    "description": "Koleksi eau de parfum dengan enam aroma utama: citrus, iris, rose, cedar, amber, dan linen.",
+    "keywords": "parfum lokal, eau de parfum, citrus perfume, iris perfume, rose perfume, cedar perfume, sela atelier",
+    "ogImage": "/images/sela/hero-night-resin.svg"
+  },
+  "creator": {
+    "name": "Coding Geh",
+    "website": "https://codinggeh.com",
+    "email": "hi@codinggeh.com",
+    "github": "https://github.com/codinggeh"
+  },
+  "brand": {
+    "name": "Sela Atelier",
+    "description": "Koleksi eau de parfum dengan botol minimal, komposisi modern, dan arah visual editorial.",
+    "tagline": "Floral tenang, citrus dingin, kayu hangat.",
+    "priceRange": "Rp175.000 - Rp560.000",
+    "concentration": "Eau de Parfum",
+    "sizes": ["10 ml", "50 ml", "3 x 10 ml"]
+  },
+  "hero": {
+    "eyebrow": "Eau de parfum",
+    "headline": "Floral tenang. Citrus dingin. Kayu hangat.",
+    "subheadline": "Enam aroma untuk kulit, kain, dan malam yang pelan.",
+    "ctaPrimary": "Lihat Koleksi",
+    "ctaSecondary": "Ukuran & Set",
+    "ctaPrimaryHref": "#collection",
+    "ctaSecondaryHref": "#details",
+    "stats": [
+      {
+        "value": "6 aroma",
+        "label": "Core line"
+      },
+      {
+        "value": "10 ml + 50 ml",
+        "label": "Ukuran"
+      },
+      {
+        "value": "Mulai Rp175.000",
+        "label": "Harga"
+      }
+    ],
+    "galleryImages": [
+      {
+        "id": "hero-1",
+        "src": "/images/sela/og-sela.jpg",
+        "alt": "Botol parfum Sela Atelier Night Resin",
+        "label": "Night Resin"
+      },
+      {
+        "id": "hero-2",
+        "src": "/images/sela/macro-citrus-veil.svg",
+        "alt": "Close crop botol parfum Citrus Veil",
+        "label": "Citrus Veil"
+      },
+      {
+        "id": "hero-3",
+        "src": "/images/sela/velvet-iris.svg",
+        "alt": "Botol parfum Velvet Iris",
+        "label": "Velvet Iris"
+      }
+    ]
+  },
+  "gallerySection": {
+    "eyebrow": "Campaign",
+    "title": "Botol, kaca, cahaya, dan crop dekat",
+    "description": ""
+  },
+  "gallery": [
+    {
+      "id": "gallery-1",
+      "src": "/images/sela/campaign-duo.svg"
+    },
+    {
+      "id": "gallery-2",
+      "src": "/images/sela/macro-velvet-iris.svg"
+    },
+    {
+      "id": "gallery-3",
+      "src": "/images/sela/citrus-veil.svg"
+    },
+    {
+      "id": "gallery-4",
+      "src": "/images/sela/campaign-trio.svg"
+    },
+    {
+      "id": "gallery-5",
+      "src": "/images/sela/cedar-mist.svg"
+    },
+    {
+      "id": "gallery-6",
+      "src": "/images/sela/linen-haze.svg"
+    },
+    {
+      "id": "gallery-7",
+      "src": "/images/sela/rose-static.svg"
+    },
+    {
+      "id": "gallery-8",
+      "src": "/images/sela/macro-citrus-veil.svg"
+    },
+    {
+      "id": "gallery-9",
+      "src": "/images/sela/night-resin.svg"
+    }
+  ],
+  "collectionSection": {
+    "eyebrow": "Collection",
+    "title": "Enam aroma utama",
+    "description": ""
+  },
+  "collection": [
+    {
+      "id": "night-resin",
+      "name": "Night Resin",
+      "price": 560000,
+      "currency": "IDR",
+      "desc": "Amber, oud, black tea",
+      "image": "/images/sela/night-resin.svg"
+    },
+    {
+      "id": "citrus-veil",
+      "name": "Citrus Veil",
+      "price": 520000,
+      "currency": "IDR",
+      "desc": "Bergamot, neroli, musk",
+      "image": "/images/sela/citrus-veil.svg"
+    },
+    {
+      "id": "velvet-iris",
+      "name": "Velvet Iris",
+      "price": 540000,
+      "currency": "IDR",
+      "desc": "Iris, pear, suede",
+      "image": "/images/sela/velvet-iris.svg"
+    },
+    {
+      "id": "cedar-mist",
+      "name": "Cedar Mist",
+      "price": 520000,
+      "currency": "IDR",
+      "desc": "Cedar, sage, mineral air",
+      "image": "/images/sela/cedar-mist.svg"
+    },
+    {
+      "id": "rose-static",
+      "name": "Rose Static",
+      "price": 530000,
+      "currency": "IDR",
+      "desc": "Rose, pink pepper, skin musk",
+      "image": "/images/sela/rose-static.svg"
+    },
+    {
+      "id": "linen-haze",
+      "name": "Linen Haze",
+      "price": 480000,
+      "currency": "IDR",
+      "desc": "Clean linen, fig leaf, white woods",
+      "image": "/images/sela/linen-haze.svg"
+    }
+  ],
+  "detailsSection": {
+    "eyebrow": "Formats",
+    "title": "Botol, travel spray, dan set",
+    "description": "Tiga format yang paling mudah dipakai untuk daily wear, tas, atau gift."
+  },
+  "details": [
+    {
+      "id": "full-bottle",
+      "title": "50 ml",
+      "meta": "Full bottle",
+      "description": "Eau de parfum utama. Mulai Rp480.000."
+    },
+    {
+      "id": "travel",
+      "title": "10 ml",
+      "meta": "Travel spray",
+      "description": "Ringkas untuk tas, meja kerja, atau layering cepat. Rp175.000."
+    },
+    {
+      "id": "discovery",
+      "title": "3 x 10 ml",
+      "meta": "Discovery set",
+      "description": "Tiga aroma pilihan dalam box matte. Rp390.000."
+    },
+    {
+      "id": "gift",
+      "title": "Gift box",
+      "meta": "Wrap option",
+      "description": "Box tebal dengan sleeve krem dan kartu pesan pendek."
+    }
+  ],
+  "disclaimer": {
+    "seoTitle": "Disclaimer - Sela Atelier by Coding Geh",
+    "seoDescription": "Halaman disclaimer untuk Sela Atelier, konsep brand parfum yang dibuat untuk portofolio.",
+    "eyebrow": "Disclaimer",
+    "title": "Sela Atelier adalah konsep portofolio.",
+    "intro": "Halaman utama ditulis seperti website brand parfum publik agar visual, motion, dan struktur produknya bisa dinilai dalam konteks yang nyata.",
+    "items": [
+      "Nama brand, produk, harga, dan materi visual dipakai sebagai simulasi presentasi desain dan front-end.",
+      "Tidak ada transaksi komersial, pemesanan, atau distribusi parfum aktif lewat situs ini.",
+      "Untuk kerja sama atau pembuatan website brand, gunakan kontak resmi Coding Geh di bawah."
+    ],
+    "closing": "",
+    "note": "",
+    "contactTitle": "Kontak pembuat",
+    "contactIntro": "Untuk project komersial atau pengembangan website brand, hubungi Coding Geh lewat kanal resmi berikut."
+  },
+  "ui": {
+    "nav": {
+      "home": "Beranda",
+      "collection": "Koleksi",
+      "details": "Format",
+      "disclaimer": "Disclaimer"
+    },
+    "common": {
+      "backHome": "Kembali ke beranda",
+      "light": "Terang",
+      "dark": "Gelap"
+    },
+    "footer": {
+      "allRightsReserved": "Seluruh hak cipta dilindungi."
+    },
+    "accessibility": {
+      "toggleTheme": "Ganti tema",
+      "switchLanguage": "Ganti bahasa",
+      "openNavigation": "Buka navigasi"
+    }
+  }
+}

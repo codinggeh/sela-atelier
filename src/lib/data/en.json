@@ -1,0 +1,232 @@
+{
+  "locale": "en",
+  "seo": {
+    "title": "Sela Atelier | Eau de Parfum in 10 ml and 50 ml",
+    "description": "A fragrance collection with six core scents across citrus, iris, rose, cedar, amber, and clean linen.",
+    "keywords": "perfume brand, eau de parfum, citrus perfume, iris perfume, cedar perfume, rose perfume, sela atelier",
+    "ogImage": "/images/sela/hero-night-resin.svg"
+  },
+  "creator": {
+    "name": "Coding Geh",
+    "website": "https://codinggeh.com",
+    "email": "hi@codinggeh.com",
+    "github": "https://github.com/codinggeh"
+  },
+  "brand": {
+    "name": "Sela Atelier",
+    "description": "A fragrance collection built around minimal bottles, modern compositions, and an editorial visual system.",
+    "tagline": "Quiet florals, cold citrus, warm woods.",
+    "priceRange": "IDR 175K - 560K",
+    "concentration": "Eau de Parfum",
+    "sizes": ["10 ml", "50 ml", "3 x 10 ml"]
+  },
+  "hero": {
+    "eyebrow": "Eau de parfum",
+    "headline": "Quiet florals. Cold citrus. Warm woods.",
+    "subheadline": "Six scents for skin, fabric, and slower nights.",
+    "ctaPrimary": "See Collection",
+    "ctaSecondary": "Sizes & Sets",
+    "ctaPrimaryHref": "#collection",
+    "ctaSecondaryHref": "#details",
+    "stats": [
+      {
+        "value": "6 scents",
+        "label": "Core line"
+      },
+      {
+        "value": "10 ml + 50 ml",
+        "label": "Sizes"
+      },
+      {
+        "value": "From IDR 175K",
+        "label": "Pricing"
+      }
+    ],
+    "galleryImages": [
+      {
+        "id": "hero-1",
+        "src": "/images/sela/og-sela.jpg",
+        "alt": "Sela Atelier Night Resin perfume bottle",
+        "label": "Night Resin"
+      },
+      {
+        "id": "hero-2",
+        "src": "/images/sela/macro-citrus-veil.svg",
+        "alt": "Close crop of Citrus Veil perfume bottle",
+        "label": "Citrus Veil"
+      },
+      {
+        "id": "hero-3",
+        "src": "/images/sela/velvet-iris.svg",
+        "alt": "Velvet Iris perfume bottle",
+        "label": "Velvet Iris"
+      }
+    ]
+  },
+  "gallerySection": {
+    "eyebrow": "Campaign",
+    "title": "Glass, bottle studies, and close crops",
+    "description": ""
+  },
+  "gallery": [
+    {
+      "id": "gallery-1",
+      "src": "/images/sela/campaign-duo.svg"
+    },
+    {
+      "id": "gallery-2",
+      "src": "/images/sela/macro-velvet-iris.svg"
+    },
+    {
+      "id": "gallery-3",
+      "src": "/images/sela/citrus-veil.svg"
+    },
+    {
+      "id": "gallery-4",
+      "src": "/images/sela/campaign-trio.svg"
+    },
+    {
+      "id": "gallery-5",
+      "src": "/images/sela/cedar-mist.svg"
+    },
+    {
+      "id": "gallery-6",
+      "src": "/images/sela/linen-haze.svg"
+    },
+    {
+      "id": "gallery-7",
+      "src": "/images/sela/rose-static.svg"
+    },
+    {
+      "id": "gallery-8",
+      "src": "/images/sela/macro-citrus-veil.svg"
+    },
+    {
+      "id": "gallery-9",
+      "src": "/images/sela/night-resin.svg"
+    }
+  ],
+  "collectionSection": {
+    "eyebrow": "Collection",
+    "title": "Six core scents",
+    "description": ""
+  },
+  "collection": [
+    {
+      "id": "night-resin",
+      "name": "Night Resin",
+      "price": 560000,
+      "currency": "IDR",
+      "desc": "Amber, oud, black tea",
+      "image": "/images/sela/night-resin.svg"
+    },
+    {
+      "id": "citrus-veil",
+      "name": "Citrus Veil",
+      "price": 520000,
+      "currency": "IDR",
+      "desc": "Bergamot, neroli, musk",
+      "image": "/images/sela/citrus-veil.svg"
+    },
+    {
+      "id": "velvet-iris",
+      "name": "Velvet Iris",
+      "price": 540000,
+      "currency": "IDR",
+      "desc": "Iris, pear, suede",
+      "image": "/images/sela/velvet-iris.svg"
+    },
+    {
+      "id": "cedar-mist",
+      "name": "Cedar Mist",
+      "price": 520000,
+      "currency": "IDR",
+      "desc": "Cedar, sage, mineral air",
+      "image": "/images/sela/cedar-mist.svg"
+    },
+    {
+      "id": "rose-static",
+      "name": "Rose Static",
+      "price": 530000,
+      "currency": "IDR",
+      "desc": "Rose, pink pepper, skin musk",
+      "image": "/images/sela/rose-static.svg"
+    },
+    {
+      "id": "linen-haze",
+      "name": "Linen Haze",
+      "price": 480000,
+      "currency": "IDR",
+      "desc": "Clean linen, fig leaf, white woods",
+      "image": "/images/sela/linen-haze.svg"
+    }
+  ],
+  "detailsSection": {
+    "eyebrow": "Formats",
+    "title": "Bottle, travel spray, and sets",
+    "description": "Three formats built for daily wear, bags, or gifting."
+  },
+  "details": [
+    {
+      "id": "full-bottle",
+      "title": "50 ml",
+      "meta": "Full bottle",
+      "description": "The core eau de parfum format. Starts at IDR 480K."
+    },
+    {
+      "id": "travel",
+      "title": "10 ml",
+      "meta": "Travel spray",
+      "description": "Compact for bags, desks, or quick layering. IDR 175K."
+    },
+    {
+      "id": "discovery",
+      "title": "3 x 10 ml",
+      "meta": "Discovery set",
+      "description": "Three selected scents in a matte presentation box. IDR 390K."
+    },
+    {
+      "id": "gift",
+      "title": "Gift box",
+      "meta": "Wrap option",
+      "description": "Thick stock box with a cream sleeve and a short note card."
+    }
+  ],
+  "disclaimer": {
+    "seoTitle": "Disclaimer - Sela Atelier by Coding Geh",
+    "seoDescription": "Disclaimer page for Sela Atelier, a fragrance concept created for portfolio use.",
+    "eyebrow": "Disclaimer",
+    "title": "Sela Atelier is a portfolio concept.",
+    "intro": "The main page is written like a public fragrance brand so the visuals, motion, and product structure can be evaluated in a realistic setting.",
+    "items": [
+      "The brand, products, prices, and visual materials are sample content for design and front-end presentation.",
+      "No fragrance sales, orders, or active commercial distribution happen through this website.",
+      "For client work or brand website development, use the official Coding Geh contact details below."
+    ],
+    "closing": "",
+    "note": "",
+    "contactTitle": "Creator contact",
+    "contactIntro": "For commercial projects or brand website development, contact Coding Geh through the official channels below."
+  },
+  "ui": {
+    "nav": {
+      "home": "Home",
+      "collection": "Collection",
+      "details": "Formats",
+      "disclaimer": "Disclaimer"
+    },
+    "common": {
+      "backHome": "Back to home",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "footer": {
+      "allRightsReserved": "All rights reserved."
+    },
+    "accessibility": {
+      "toggleTheme": "Toggle theme",
+      "switchLanguage": "Switch language",
+      "openNavigation": "Open navigation"
+    }
+  }
+}
